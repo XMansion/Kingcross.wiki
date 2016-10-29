@@ -22,5 +22,9 @@ Once its done, you can generate keycloak.json from the Keycloak Admin Pannel
 }
 `
 
+This keycloak.json gets added to my resource folder.
+We will talk more about it.
+But thats all we need to proceed further
+
 
 
